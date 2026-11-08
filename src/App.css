@@ -1,0 +1,51 @@
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#gameBoard-img {
+  width: 50%;
+  height: auto;
+  display: block;
+}
+
+.board-container {
+  position: relative;
+}
+
+.spaces {
+  position:absolute;
+  inset: 0;
+}
+
+.space {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+}
+
+.red {
+  background-color: red;
+}
+
+.orange {
+  background-color: orange;
+}
+
+.yellow {
+  background-color: yellow;
+}
+
+.green {
+  background-color: green;
+}
+
+.blue {
+  background-color: blue;
+}
+
+.purple {
+  background-color: purple;
+}
