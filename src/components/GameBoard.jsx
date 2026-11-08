@@ -15,7 +15,7 @@ function GameBoard({ players }) {
       <div className="board-container">
         <img id="gameBoard-img" src="/aslcandyland/candyland-board.png" alt="Game Board" />
         <div className="spaces">
-          {space.slice(0, 15).map((s) => (
+          {space.slice(0, 31).map((s) => (
             <div 
             key={s.id} 
             className={`space ${s.color}`}
