@@ -1,4 +1,5 @@
-
+import { useState } from 'react';
+import PlayerPiece from './PlayerPiece';
 import positions from '../data/boardPositions';
 
 function GameBoard({ players }) {
@@ -7,7 +8,10 @@ function GameBoard({ players }) {
         id: index + 1,
         color: colors[index % 6]
     }));
+    const playerColors = ['#ec4899', '#06b6d4', '#eab308', '#8b5cf6'];
     
+  const [playerPositions, setPlayerPositions] = useState(Array(players.length).fill(0));
+
   return (
     <div>
       <h1>ASL Candyland</h1>
@@ -24,7 +28,21 @@ function GameBoard({ players }) {
             className={`space ${s.color}`}
             style={positions[s.id - 1]}></div>
           ))}
+          <div className="players">
+            {players.map((player, index) => (
+              <PlayerPiece 
+              key={player} 
+              name={player}
+              color={playerColors[index]}
+              position={positions[playerPositions[index]]}
+               />
+            ))}
+          </div>
+          <button disabled={playerPositions.every(position => position >= positions.length - 1)} onClick={() => setPlayerPositions(positions => positions.map(position => position + 1))}>
+            Next Space
+          </button>
         </div>
+        
       </div>
     </div>
   );

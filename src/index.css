@@ -18,6 +18,7 @@ body {
 .spaces {
   position:absolute;
   inset: 0;
+  z-index: 1;
 }
 
 .space {
@@ -49,6 +50,28 @@ body {
 
 .purple {
   background-color: purple;
+}
+
+.players {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.player-piece {
+  width: 3cqw;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 2px solid white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.player-name {
+  font-size: 0.8rem;
+  text-align: center;
 }
 
 .rotate-message {
