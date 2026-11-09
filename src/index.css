@@ -50,3 +50,19 @@ body {
 .purple {
   background-color: purple;
 }
+
+.rotate-message {
+  display: none;
+}
+
+@media (max-width: 768px) and (orientation: portrait) {
+  .rotate-message {
+    display: block;
+    text-align: center;
+    padding: 2rem;
+  }
+
+  .board-container {
+    display: none;
+  }
+}

@@ -36,8 +36,54 @@ const positions = [
         {left: '79.5%', top: '37%', transform: 'rotate(-90deg)'},
         //round 6
         {left: '75.25%', top: '37.75%', transform: 'rotate(-105deg)'},
+        {left: '71.5%', top: '40%', transform: 'rotate(-115deg)'},
+        {left: '68%', top: '43%', transform: 'rotate(-125deg)'},
+        {left: '64.75%', top: '47%', transform: 'rotate(-125deg)'},
+        {left: '61.25%', top: '50%', transform: 'rotate(-120deg)'},
+        {left: '57.5%', top: '52.25%', transform: 'rotate(-105deg)'},
+        //round 7
+        {left: '53.5%', top: '53%', transform: 'rotate(-95deg)'},
+        {left: '49.5%', top: '53%', transform: 'rotate(-85deg)'},
+        {left: '45.5%', top: '52.25%', transform: 'rotate(-75deg)'},
+        {left: '41.75%', top: '50.25%', transform: 'rotate(-65deg)'},
+        {left: '38%', top: '47.25%', transform: 'rotate(-55deg)'},
+        {left: '34.75%', top: '43.75%', transform: 'rotate(-55deg)'},
+        //round 8
+        {left: '31.25%', top: '40.5%', transform: 'rotate(-65deg)'},
+        {left: '27.25%', top: '39%', transform: 'rotate(-85deg)'},
+        {left: '23%', top: '39%', transform: 'rotate(-95deg)'},
+        {left: '19%', top: '40%', transform: 'rotate(-105deg)'},
+        {left: '15%', top: '41.25%', transform: 'rotate(-100deg)'},
+        {left: '10.75%', top: '41.5%', transform: 'rotate(-80deg)'},
+        //round 9
+        {left: '6.75%', top: '39.5%', transform: 'rotate(-50deg)'},
+        {left: '4.25%', top: '34%', transform: 'rotate(0deg)'},
+        {left: '6.5%', top: '27.75%', transform: 'rotate(40deg)'},
+        {left: '11%', top: '25%', transform: 'rotate(85deg)'},
+        {left: '15%', top: '24.5%', transform: 'rotate(90deg)'},
+        {left: '19%', top: '24.75%', transform: 'rotate(95deg)'},
+        //round 10
+        {left: '23%', top: '25%', transform: 'rotate(90deg)'},
+        {left: '27%', top: '24%', transform: 'rotate(75deg)'},
+        {left: '30.75%', top: '21%', transform: 'rotate(60deg)'},
+        {left: '34.25%', top: '17.75%', transform: 'rotate(60deg)'},
+        {left: '37.75%', top: '15%', transform: 'rotate(65deg)'},
+        {left: '41.5%', top: '13%', transform: 'rotate(75deg)'},
+        //round 11
+        {left: '45.5%', top: '12%', transform: 'rotate(90deg)'},
+        {left: '49.5%', top: '12.25%', transform: 'rotate(95deg)'},
+        {left: '53.5%', top: '13.5%', transform: 'rotate(105deg)'},
+        {left: '57.25%', top: '16.75%', transform: 'rotate(125deg)'},
+        {left: '60.25%', top: '21%', transform: 'rotate(135deg)'},
+        {left: '63.5%', top: '25%', transform: 'rotate(125deg)'},
+        //round 12
+        {left: '67.5%', top: '27.75%', transform: 'rotate(105deg)'},
+        {left: '71.5%', top: '29%', transform: 'rotate(95deg)'},
+        {left: '75.5%', top: '29%', transform: 'rotate(85deg)'},
+        {left: '79.5%', top: '28.25%', transform: 'rotate(80deg)'},
+        {left: '83.5%', top: '26.75%', transform: 'rotate(70deg)'},
+        {left: '87.25%', top: '23.25%', transform: 'rotate(50deg)'},
         
-
     ];
 
 export default positions;
