@@ -52,6 +52,35 @@ body {
   background-color: purple;
 }
 
+.space.candy,
+.space.ice-cream,
+.space.cake,
+.space.cookie {
+  outline: 3px solid white;
+}
+
+.space img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.space.candy img {
+  transform: rotate(-85deg);
+}
+
+.space.ice-cream img {
+  transform: rotate(-95deg);
+}
+
+.space.cake img {
+  transform: rotate(85deg);
+}
+
+.space.cookie img {
+  transform: rotate(-85deg);
+}
+
 .players {
   position: absolute;
   inset: 0;
