@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import PlayerPiece from './PlayerPiece';
 import positions from '../data/boardPositions';
+import '../data/cards.js';
 
 function GameBoard({ players }) {
     const colors = ['red', 'orange', 'yellow', 'green', 'blue', 'purple'];
@@ -23,6 +24,7 @@ function GameBoard({ players }) {
 
   return (
     <div>
+      
       <h1>ASL Candyland</h1>
       <p>Players: {players.join(', ')}</p>
       <p>Current Turn: {players[currentPlayer]}'s turn!</p>
