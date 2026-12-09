@@ -2,6 +2,7 @@ import { useState } from 'react';
 import PlayerPiece from './PlayerPiece';
 import positions from '../data/boardPositions';
 import '../data/cards.js';
+import deck from '../data/cards.js';
 
 function GameBoard({ players }) {
     const colors = ['red', 'orange', 'yellow', 'green', 'blue', 'purple'];
@@ -21,6 +22,16 @@ function GameBoard({ players }) {
     
   const [playerPositions, setPlayerPositions] = useState(Array(players.length).fill(0));
   const [currentPlayer, setCurrentPlayer] = useState(0);
+
+  const [remainingCards, setRemainingCards] = useState([...deck]);
+  const [currentCard, setCurrentCard] = useState(null);
+  const drawCard = () => {
+    if (remainingCards.length > 0) {
+      const newCard = remainingCards[0];
+      setCurrentCard(newCard);
+      setRemainingCards(remainingCards.slice(1));
+    }
+  };
 
   return (
     <div>
@@ -55,17 +66,29 @@ function GameBoard({ players }) {
                />
             ))}
           </div>
-          <button disabled={playerPositions[currentPlayer] >= positions.length - 1} onClick={() => {
-  setPlayerPositions(positions =>
-    positions.map((position, index) =>
-      index === currentPlayer ? position + 1 : position
-    )
-  );
+          <button disabled={playerPositions[currentPlayer] >= positions.length - 1} 
+          onClick={() => {
+          setPlayerPositions(positions =>
+            positions.map((position, index) =>
+              index === currentPlayer ? position + 1 : position
+            )
+          );
 
-  setCurrentPlayer((currentPlayer + 1) % players.length);
-}}>
+            setCurrentPlayer((currentPlayer + 1) % players.length);
+          }}>
             Next Space
           </button>
+          <button onClick={drawCard}>
+            Draw Card
+          </button>
+          {currentCard ? (
+            <img
+              className="asl-card"
+              src={currentCard.gif}
+              alt="ASL card"
+            />
+          ) : null}
+          
         </div>
         
       </div>
